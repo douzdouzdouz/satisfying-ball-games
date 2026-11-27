@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satisfying Ball Games Studio — 2D Physics Video Creator &amp; TikTok Uploader</title>
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <style>
+    :root {
+      --bg: #0b1022;
+      --surface: #121a35;
+      --surface-alt: #182346;
+      --border: #263566;
+      --text: #eef2ff;
+      --muted: #a5b4d6;
+      --cyan: #22d3ee;
+      --magenta: #ec4899;
+      --gold: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1b2550 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 920px; margin: 0 auto; padding: 28px 20px 56px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .brand-title { font-weight: 700; font-size: 1.15rem; margin: 0; }
+    .brand-sub { color: var(--muted); font-size: 0.9rem; margin: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 500; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin: 28px 0;
+    }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; }
+    .hero p { margin: 0 0 16px; color: var(--muted); }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge {
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .hero-icon {
+      width: 140px;
+      height: 140px;
+      border-radius: 22px;
+      border: 2px solid var(--border);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin: 24px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h2, .card h3 { margin-top: 0; color: var(--text); }
+    .card p, .card li { color: var(--muted); }
+    .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .steps li {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--muted);
+    }
+    .steps li strong { color: var(--text); }
+    footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    @media (max-width: 680px) {
+      .hero { grid-template-columns: 1fr; text-align: left; }
+      .hero-icon { width: 108px; height: 108px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="app_icon.png" alt="Satisfying Ball Games icon">
+        <div>
+          <p class="brand-title">Satisfying Ball Games Studio</p>
+          <p class="brand-sub">Free Desktop 2D Physics Video Creator &amp; TikTok Uploader</p>
+        </div>
+      </div>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Render 2D physics animations locally and publish straight to TikTok</h1>
+        <p>
+          <strong>Satisfying Ball Games Studio</strong> is a free, local-first desktop creator utility built by an
+          independent developer. It renders deterministic 1080&times;1920 @ 60 FPS 2D physics videos on your computer
+          and lets creators connect their TikTok account via official OAuth 2.0 to send drafts or publish videos
+          through the TikTok Content Posting API.
+        </p>
+        <div class="badge-row">
+          <span class="badge">1080&times;1920 @ 60 FPS</span>
+          <span class="badge">Local-First Desktop App</span>
+          <span class="badge">Official TikTok API v2</span>
+          <span class="badge">Free &mdash; Nothing Sold</span>
+        </div>
+      </div>
+      <img class="hero-icon" src="app_icon.png" alt="Satisfying Ball Games pixel-art ball icon">
+    </section>
+
+    <section class="grid" aria-label="Key capabilities">
+      <div class="card">
+        <h3>Deterministic Physics Engine</h3>
+        <p>
+          Generates vertical arena simulations (bouncing growth, rotating rings, shrinking walls, dual fusion, and
+          swarm battles) with natural climax timing and zero abrupt cuts.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Dynamic Stereo Sound</h3>
+        <p>
+          Synthesizes reactive musical notes synchronized to physical collisions and escalating intensity directly
+          into H.264 + AAC MP4 files on your machine.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Official TikTok Publishing</h3>
+        <p>
+          Uses TikTok Login Kit (OAuth 2.0 with PKCE) and Content Posting API (<code>video.upload</code> and
+          <code>video.publish</code>) to send videos to your TikTok drafts inbox or publish with creator-chosen
+          privacy settings.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li><strong>1. Render locally:</strong> Run the desktop generator on your PC to produce vertical MP4 clips and sidecar captions.</li>
+        <li><strong>2. Authorize TikTok:</strong> Sign in with TikTok Login Kit via your local browser; OAuth tokens stay strictly on your own computer.</li>
+        <li><strong>3. Upload cleanly:</strong> Send your rendered video to your TikTok Inbox (drafts) or publish directly via the official Content Posting API.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <div>
+        &copy; 2026 Satisfying Ball Games Studio (Independent Developer) &middot; Contact:
+        <a href="mailto:adrienguignard1@gmail.com">adrienguignard1@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
